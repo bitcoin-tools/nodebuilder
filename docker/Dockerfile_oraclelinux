@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Oracle Linux is known for its robustness and performance.
 # This Dockerfile is a good choice for modern and resource-rich environments.
-FROM oraclelinux:10@sha256:2f145af52abf6ee5be815b35751c65dc1531a4c709904c4fd7f72b23fdbc5015
+FROM oraclelinux:10@sha256:14b1e29a37e22cbe49733010249b6c25c808e1be4a434619c516a4ad97ecd23f
 
 # Set the terminal type to Xterm.
 ENV TERM=xterm
